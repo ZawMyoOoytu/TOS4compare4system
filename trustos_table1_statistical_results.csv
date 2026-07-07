@@ -1,0 +1,5 @@
+Method,Accuracy (%),Policy Violation Rate (%),Conflict Resolution Efficiency (%),Trust Stability Index
+UMA,67.62 ± 5.00,19.73 ± 4.78,0.00 ± 0.00,0.588 ± 0.031
+RB-MAS,81.81 ± 3.19,0.00 ± 0.00,62.14 ± 5.08,0.741 ± 0.019
+ROF,86.99 ± 2.36,0.00 ± 0.00,50.23 ± 1.94,0.745 ± 0.029
+TrustOS,99.00 ± 0.53,0.66 ± 0.43,91.84 ± 1.32,0.917 ± 0.034
